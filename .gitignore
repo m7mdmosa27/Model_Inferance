@@ -1,0 +1,22 @@
+# Ignore model/data outputs but keep placeholder files to preserve directories
+models/**
+!models/
+!models/.gitkeep
+!models/Best_Model/
+!models/Best_Model/.gitkeep
+
+images/**
+!images/
+!images/.gitkeep
+
+videos/**
+!videos/
+!videos/.gitkeep
+
+output/**
+!output/
+!output/.gitkeep
+!output/yolo_results/
+!output/yolo_results/.gitkeep
+!output/yolo_results/results/
+!output/yolo_results/results/.gitkeep
